@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="자리요 앱 개인정보처리방침">
+  <title>자리요 개인정보처리방침</title>
+  <style>
+    :root { color-scheme: light; --ink:#26302f; --muted:#687370; --line:#dfe7e4; --mint:#0f8f83; --paper:#fffdf8; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:#f4f8f6; color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR","Segoe UI",sans-serif; line-height:1.75; }
+    main { width:min(820px,calc(100% - 32px)); margin:40px auto; padding:42px; background:var(--paper); border:1px solid var(--line); border-radius:24px; box-shadow:0 12px 38px rgba(34,61,56,.08); }
+    h1 { margin:0 0 8px; font-size:clamp(28px,5vw,40px); letter-spacing:-.04em; }
+    h2 { margin:36px 0 10px; padding-top:8px; font-size:20px; letter-spacing:-.02em; }
+    p, li { font-size:15px; }
+    .lead { color:var(--muted); margin:0; }
+    .badge { display:inline-block; margin-top:18px; padding:6px 12px; border-radius:999px; background:#e2f4ef; color:#08756c; font-size:13px; font-weight:700; }
+    table { width:100%; border-collapse:collapse; margin-top:12px; font-size:14px; }
+    th, td { padding:12px; border:1px solid var(--line); text-align:left; vertical-align:top; }
+    th { background:#f0f6f3; }
+    a { color:var(--mint); }
+    footer { margin-top:38px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+    @media (max-width:600px) { main { margin:0; width:100%; padding:28px 20px; border:0; border-radius:0; } table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>자리요 개인정보처리방침</h1>
+  <p class="lead">LECO Studio는 자리요 이용자의 개인정보를 필요한 범위에서만 안전하게 처리합니다.</p>
+  <span class="badge">시행일 2026년 8월 19일</span>
+
+  <h2>1. 적용 대상</h2>
+  <p>이 방침은 Android 앱 <strong>자리요</strong>(패키지명 <code>studio.leco.jariyo</code>)에 적용됩니다. 자리요는 회원가입이나 로그인을 요구하지 않습니다.</p>
+
+  <h2>2. 처리하는 정보</h2>
+  <table>
+    <thead><tr><th>정보</th><th>이용 목적</th><th>처리 방식</th></tr></thead>
+    <tbody>
+      <tr><td>정확한 위치 및 대략적인 위치</td><td>주변 버스, 주차장, 약국, 응급실, 생활 편의시설과 거리를 찾고 지도에 표시</td><td>위치 권한을 허용한 경우에만 사용되며, 주변 정보를 요청할 때 자리요 서버로 전송될 수 있음</td></tr>
+      <tr><td>앱 이용 동작</td><td>사용자가 선택한 시설 종류와 화면에 맞는 정보 제공, 오류 및 오용 방지</td><td>기능 요청 과정에서 필요한 항목만 처리</td></tr>
+      <tr><td>기기·앱 기술정보</td><td>지도 SDK 인증, 보안, 장애 대응 및 서비스 안정성 유지</td><td>앱 버전, 네트워크 정보, IP 주소와 같은 최소 기술정보가 자동 처리될 수 있음</td></tr>
+      <tr><td>앱 설정 및 오류 기록</td><td>기본 내비 선택 저장, 앱 충돌 원인 확인</td><td>기기에만 저장되며 자동으로 서버에 전송되지 않음</td></tr>
+    </tbody>
+  </table>
+
+  <h2>3. 권한</h2>
+  <ul>
+    <li><strong>위치:</strong> 현재 위치를 기준으로 주변 장소와 거리를 표시하기 위해 사용합니다. 권한을 거부해도 위치가 필요하지 않은 일부 기능은 이용할 수 있습니다.</li>
+    <li><strong>인터넷 및 네트워크 상태:</strong> 지도와 실시간 생활정보를 불러오기 위해 사용합니다.</li>
+  </ul>
+
+  <h2>4. 제3자 서비스</h2>
+  <p>자리요는 기능 제공을 위해 Google Play 서비스 위치 기능, 카카오 지도·내비 SDK 및 외부 내비 앱을 사용할 수 있습니다. 해당 서비스는 지도 표시, 위치 확인, 목적지 전달과 보안 인증을 위해 필요한 기술정보를 각 사업자의 방침에 따라 처리할 수 있습니다.</p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a></li>
+    <li><a href="https://www.kakao.com/policy/privacy" rel="noopener">카카오 개인정보처리방침</a></li>
+  </ul>
+
+  <h2>5. 보유 및 삭제</h2>
+  <p>위치 좌표는 주변 정보 제공을 위해 처리하며 회원 프로필과 결합하지 않습니다. 서버의 보안·장애 대응에 필요한 최소 접속 기록은 목적 달성에 필요한 기간 동안만 보관한 뒤 삭제합니다. 기기에 저장된 설정과 오류 기록은 앱 데이터 삭제 또는 앱 삭제로 제거할 수 있습니다.</p>
+
+  <h2>6. 공유 및 판매</h2>
+  <p>LECO Studio는 이용자의 개인정보를 판매하지 않습니다. 법령상 의무가 있거나 이용자가 요청한 지도·내비 기능을 제공하는 경우를 제외하고 개인정보를 독립적인 광고 또는 마케팅 목적으로 제3자에게 제공하지 않습니다.</p>
+
+  <h2>7. 보안</h2>
+  <p>자리요는 전송 구간 암호화와 접근 제한 등 합리적인 보호조치를 적용합니다. 다만 인터넷을 통한 모든 전송과 저장의 절대적인 안전을 보장할 수는 없습니다.</p>
+
+  <h2>8. 아동의 개인정보</h2>
+  <p>자리요는 만 13세 미만 아동을 대상으로 하지 않으며, 만 13세 미만 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+
+  <h2>9. 이용자의 선택과 문의</h2>
+  <p>위치 권한은 Android 설정에서 언제든 변경할 수 있습니다. 개인정보 처리나 삭제에 관한 문의는 아래 공개 문의 창구에 남겨 주세요.</p>
+  <p><a href="https://github.com/choi32013/Jariyo-privacy/issues">자리요 개인정보 문의</a></p>
+
+  <h2>10. 방침 변경</h2>
+  <p>서비스나 법령이 변경되면 이 방침을 수정할 수 있습니다. 중요한 변경사항은 앱 또는 이 페이지를 통해 알립니다.</p>
+
+  <footer>운영자: LECO Studio · 마지막 업데이트: 2026년 8월 19일</footer>
+</main>
+</body>
+</html>
